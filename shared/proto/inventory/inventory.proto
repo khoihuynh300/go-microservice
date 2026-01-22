@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package inventory;
+
+option go_package = "github.com/khoihuynh300/go-microservice/shared/proto/inventory;inventorypb";
+
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/empty.proto";
+import "buf/validate/validate.proto";
+import "google/api/annotations.proto";
+
+service InventoryService {
+}
+
